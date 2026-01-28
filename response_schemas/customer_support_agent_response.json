@@ -1,0 +1,73 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697a23f7770c35d0c7588a11",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries using knowledge base, provides troubleshooting guidance, and suggests human support when confidence is low or query is complex",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "confidence": "string",
+      "sources": [
+        "string"
+      ],
+      "suggest_human_support": "boolean",
+      "human_support_reason": "string",
+      "related_topics": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "If you have already tried the 'Forgot Password' link and did not receive a password reset email, please check your spam or junk folder, as sometimes automated emails may be filtered there. Also, ensure you entered the correct email address associated with your account. If the email still does not arrive after several minutes, there may be an issue with email delivery or your account settings. In this case, it is recommended to contact human support directly so they can assist you further in securely resetting your password.",
+      "confidence": "medium",
+      "sources": [
+        "Account Recovery Process",
+        "Password Reset Troubleshooting"
+      ],
+      "suggest_human_support": true,
+      "human_support_reason": "User did not receive the password reset email after using the 'Forgot Password' link; may require account-specific troubleshooting by support.",
+      "related_topics": [
+        "Account access issues",
+        "Updating account information",
+        "Contacting support"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T20:27:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T14:59:03.006120",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "If you have already tried the 'Forgot Password' link and did not receive a password reset email, please check your spam or junk folder, as sometimes automated emails may be filtered there. Also, ensure you entered the correct email address associated with your account. If the email still does not arrive after several minutes, there may be an issue with email delivery or your account settings. In this case, it is recommended to contact human support directly so they can assist you further in securely resetting your password.",
+      "confidence": "medium",
+      "sources": [
+        "Account Recovery Process",
+        "Password Reset Troubleshooting"
+      ],
+      "suggest_human_support": true,
+      "human_support_reason": "User did not receive the password reset email after using the 'Forgot Password' link; may require account-specific troubleshooting by support.",
+      "related_topics": [
+        "Account access issues",
+        "Updating account information",
+        "Contacting support"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T20:27:41Z"
+    }
+  },
+  "test_passed": true
+}

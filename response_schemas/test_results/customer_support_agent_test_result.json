@@ -1,0 +1,32 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697a23f7770c35d0c7588a11",
+  "test_message": "How can I reset my password? I've tried the forgot password link but didn't receive an email.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-28T14:59:03.002017",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "If you have already tried the 'Forgot Password' link and did not receive a password reset email, please check your spam or junk folder, as sometimes automated emails may be filtered there. Also, ensure you entered the correct email address associated with your account. If the email still does not arrive after several minutes, there may be an issue with email delivery or your account settings. In this case, it is recommended to contact human support directly so they can assist you further in securely resetting your password.",
+      "confidence": "medium",
+      "sources": [
+        "Account Recovery Process",
+        "Password Reset Troubleshooting"
+      ],
+      "suggest_human_support": true,
+      "human_support_reason": "User did not receive the password reset email after using the 'Forgot Password' link; may require account-specific troubleshooting by support.",
+      "related_topics": [
+        "Account access issues",
+        "Updating account information",
+        "Contacting support"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T20:27:41Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"If you have already tried the 'Forgot Password' link and did not receive a password reset email, please check your spam or junk folder, as sometimes automated emails may be filtered there. Also, ensure you entered the correct email address associated with your account. If the email still does not arrive after several minutes, there may be an issue with email delivery or your account settings. In this case, it is recommended to contact human support directly so they can assist you further in securely resetting your password.\",\n    \"confidence\": \"medium\",\n    \"sources\": [\"Account Recovery Process\", \"Password Reset Troubleshooting\"],\n    \"suggest_human_support\": true,\n    \"human_support_reason\": \"User did not receive the password reset email after using the 'Forgot Password' link; may require account-specific troubleshooting by support.\",\n    \"related_topics\": [\"Account access issues\", \"Updating account information\", \"Contacting support\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-13T20:27:41Z\"\n  }\n}"
+}
